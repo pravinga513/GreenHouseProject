@@ -1,7 +1,7 @@
 <!-- portfolio
 title: Greenhouse Management System
 category: Web application
-badge: ?? Plant & Fruit Storefront + Admin
+badge: 🌱 Plant & Fruit Storefront + Admin
 summary: A static greenhouse storefront with a fruit, plant and flower catalogue, cart and billing flow, browser-local user accounts and an admin dashboard for order management, all stored in IndexedDB.
 tags: HTML, CSS, JavaScript, IndexedDB
 link: https://pravinga513.github.io/GreenHouseProject/
